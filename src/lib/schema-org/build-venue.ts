@@ -48,6 +48,9 @@ function amenityFeatures(config: VenueConfig): JsonLdObject[] {
 function venueSameAs(config: VenueConfig): string[] {
   const links = new Set<string>(config.sameAs)
   links.add(config.googleMapsUrl)
+  if (config.instagramProfileUrl) {
+    links.add(config.instagramProfileUrl)
+  }
   if (config.facebookPageUrl) {
     links.add(config.facebookPageUrl)
   }

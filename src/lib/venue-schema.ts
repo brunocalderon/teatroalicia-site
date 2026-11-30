@@ -92,6 +92,15 @@ export const venueConfigSchema = z.object({
     whatsappUrl: z.string().url().optional(),
     contactFormUrl: z.string().url().optional(),
   }),
+  /** Staff / internal destinations in `HomeContactFooter` (not contact or Schema.org). */
+  footerStaffLinks: z
+    .array(
+      z.object({
+        label: z.string().min(1),
+        href: z.string().url(),
+      }),
+    )
+    .default([]),
   /** Empty when the venue opens only for scheduled events (see `openingHoursNote`). */
   openingHoursSpecification: z.array(openingHoursSpecificationSchema).default([]),
   openingHoursNote: z.string().min(1).optional(),
@@ -102,6 +111,8 @@ export const venueConfigSchema = z.object({
   amenities: amenitySchema,
   /** Verified external profiles only; venue URL is not listed here. */
   sameAs: z.array(z.string().url()).min(1),
+  /** Canonical venue Instagram (footer, JSON-LD `sameAs`). */
+  instagramProfileUrl: z.string().url().optional(),
   facebookPageUrl: z.string().url().optional(),
 })
 

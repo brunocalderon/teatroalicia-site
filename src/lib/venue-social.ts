@@ -1,8 +1,9 @@
 import type { VenueConfig } from "@/lib/venue-schema"
 
 export function instagramUrlFromVenue(venue: VenueConfig): string | undefined {
-  return venue.sameAs?.find((url) =>
-    /instagram\.com/i.test(url),
+  return (
+    venue.instagramProfileUrl ??
+    venue.sameAs?.find((url) => /instagram\.com/i.test(url))
   )
 }
 

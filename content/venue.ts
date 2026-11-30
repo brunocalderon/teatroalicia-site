@@ -6,8 +6,7 @@ import { venueConfigSchema, type VenueConfig } from "../src/lib/venue-schema"
  */
 export const venueConfig: VenueConfig = venueConfigSchema.parse({
   name: "Teatro Alicia",
-  description:
-    "Teatro Alicia es un espacio de eventos y conciertos en Lo Barnechea, Santiago: música en vivo, experiencias nocturnas y programación cultural con bar, guardarropía y estacionamiento. Abre al público según el calendario de cada evento.",
+  description: "Teatro Alicia es un espacio de eventos y conciertos en Lo Barnechea, Santiago: música en vivo, experiencias nocturnas y programación cultural con bar, guardarropía y estacionamiento. Abre al público según el calendario de cada evento.",
   slogan: "Música en vivo y experiencias nocturnas en Santiago",
   keywords: [
     "Centro de eventos",
@@ -42,6 +41,16 @@ export const venueConfig: VenueConfig = venueConfigSchema.parse({
   },
   googleMapsUrl: "https://www.google.com/maps?cid=8756366332775947293",
   googlePlaceId: "ChIJYyhp4ZDLYpYRHdxMVMnchHk",
+  footerStaffLinks: [
+    {
+      label: "Acceso RRPPs",
+      href: "https://teatroalicia.com/#",
+    },
+    {
+      label: "Intranet",
+      href: "https://teatroalicia.com/#",
+    },
+  ],
   contact: {
     email: "contacto@teatroalicia.com",
     contactFormUrl: "https://teatroalicia.com/contacto",
@@ -50,8 +59,7 @@ export const venueConfig: VenueConfig = venueConfigSchema.parse({
     // whatsappUrl: "https://wa.me/56989012354",
   },
   openingHoursSpecification: [],
-  openingHoursNote:
-    "Sin horario fijo: el recinto opera a demanda según cada evento programado. Consulta fecha y hora en la ficha del evento o en la boletería.",
+  openingHoursNote: "Sin horario fijo: el recinto opera a demanda según cada evento programado. Consulta fecha y hora en la ficha del evento o en la boletería.",
   priceRange: "$$",
   currenciesAccepted: ["CLP"],
   paymentAccepted: ["Efectivo", "Tarjetas de crédito", "Tarjetas de débito"],
@@ -61,13 +69,15 @@ export const venueConfig: VenueConfig = venueConfigSchema.parse({
     barFoodDescription: "Bar y servicio de comida en el recinto.",
     cloakroom: true,
     parking: true,
-    parkingDescription: "Estacionamiento cercano.",
+    parkingDescription: "Estacionamiento disponible en las inmediaciones.",
     smokingTerrace: true,
   },
   sameAs: [
-    "https://www.instagram.com/teatroalicia.scl/",
-    "https://www.facebook.com/165032207039077/",
+    "https://www.instagram.com/aliciaprimescl/",
+    "https://www.passline.com/venue/teatro-alicia",
+    "https://www.instagram.com/popular/teatro-alicia-lo-barnechea/"
   ],
+  instagramProfileUrl: "https://www.instagram.com/teatroalicia.scl/",
   facebookPageUrl: "https://www.facebook.com/165032207039077/",
 })
 

@@ -13,6 +13,7 @@ const instagramUrl = instagramUrlFromVenue(venue)
 const contactFormHref = contact.contactFormUrl
   ? new URL(contact.contactFormUrl).pathname
   : "/contacto"
+const footerStaffLinks = venue.footerStaffLinks
 ---
 
 <footer id="contacto" class="home-footer">
@@ -23,7 +24,7 @@ const contactFormHref = contact.contactFormUrl
       {address.streetAddress}, {address.postalCode}{" "}
       {address.addressLocality}, Chile
     </p>
-    <nav class="home-footer__nav" aria-label="Contacto y redes">
+    <nav class="home-footer__nav" aria-label="Contacto, accesos y redes">
       <a href={contactFormHref}>Contacto</a>
       <a href={googleMapsUrl} rel="noopener noreferrer" target="_blank">
         Cómo llegar
@@ -33,6 +34,11 @@ const contactFormHref = contact.contactFormUrl
           Instagram
         </a>
       ) : null}
+      {footerStaffLinks.map((link) => (
+        <a href={link.href} rel="noopener noreferrer" target="_blank">
+          {link.label}
+        </a>
+      ))}
     </nav>
   </div>
   <LivestackBrand />
